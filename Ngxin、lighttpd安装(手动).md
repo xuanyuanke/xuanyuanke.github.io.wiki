@@ -58,6 +58,25 @@
      $  wget https://download.lighttpd.net/lighttpd/releases-1.4.x/lighttpd-1.4.50.tar.gz
      $  tar -zxvf lighttpd*
      $ ./configure --prefix=/usr/local/lighttpd   (这一步可能出现bzip2找不到安装依赖包  yum install gcc glib2-devel openssl-devel pcre-devel bzip2-devel gzip-devel zlib-devel  )
+     $ make && make install
+
+     至此安装完成
+     $  cd /usr/local/lighttpd
+
+四、开启80端口
+    $firewall-cmd --zone=public --add-port=80/tcp --permanent 
+    $命令含义：
+    $--zone #作用域
+    $--add-port=80/tcp  #添加端口，格式为：端口/通讯协议
+    $--permanent   #永久生效，没有此参数重启后失效
+重启防火墙：
+
+    $systemctl stop firewalld.service  
+    $systemctl start firewalld.service  
+
+或者：
+
+    $firewall-cmd  --reload
      
 
 
