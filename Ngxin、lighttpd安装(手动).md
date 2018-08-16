@@ -57,7 +57,7 @@
 
      $  wget https://download.lighttpd.net/lighttpd/releases-1.4.x/lighttpd-1.4.50.tar.gz
      $  tar -zxvf lighttpd*
-     $ ./configure --prefix=/usr/local/lighttpd   (这一步可能出现bzip2找不到)
+     $ ./configure --prefix=/usr/local/lighttpd   (这一步可能出现bzip2找不到安装依赖包  yum install gcc glib2-devel openssl-devel pcre-devel bzip2-devel gzip-devel zlib-devel  )
      
 
 
