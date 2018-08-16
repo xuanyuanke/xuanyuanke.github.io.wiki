@@ -52,4 +52,12 @@
 
 安装完毕后，进入安装后目录（/usr/local/nginx）便可以启动或停止它了。
 
-到此，使用CentOS安装nginx已经完成了，其实看看还是蛮简单的。
+三、安装lightpd
+     
+
+     $  wget https://download.lighttpd.net/lighttpd/releases-1.4.x/lighttpd-1.4.50.tar.gz
+     $  tar -zxvf lighttpd*
+     $ ./configure --prefix=/usr/local/lighttpd   (这一步可能出现bzip2找不到)
+     
+
+
