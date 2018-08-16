@@ -59,9 +59,14 @@
      $  tar -zxvf lighttpd*
      $ ./configure --prefix=/usr/local/lighttpd   (这一步可能出现bzip2找不到安装依赖包  yum install gcc glib2-devel openssl-devel pcre-devel bzip2-devel gzip-devel zlib-devel  )
      $ make && make install
-
-     至此安装完成
-     $  cd /usr/local/lighttpd
+     复制doc/config文件夹配置文件到/usr/local/lighttpd
+     创建/var/log/lighttpd文件夹
+     注释掉lighttpd.conf 中
+     $server.use-ipv6 = "enable"
+     $server.username = "lighttpd"
+     $server.groupname = "lighttpd"
+     $sudo ./lighttpd -f ../config/lighttpd.conf 
+     至此安装完成 
 
 四、开启80端口
     $firewall-cmd --zone=public --add-port=80/tcp --permanent 
