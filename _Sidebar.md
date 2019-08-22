@@ -7,4 +7,4 @@
    *[wrk压测](https://github.com/xuanyuanke/xuanyuanke.github.io/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%8E%8B%E5%8A%9B%E6%B5%8B%E8%AF%95%EF%BC%88HTTP%EF%BC%89)
 ### Node 环境
 * npm 安装
-* EchartsAPI(https://github.com/xuanyuanke/xuanyuanke.github.io/wiki/echarts-API)
+* Echarts[API](https://github.com/xuanyuanke/xuanyuanke.github.io/wiki/echarts-API)
